@@ -1,4 +1,4 @@
-import { useState, type JSX } from 'react'
+import { useState } from 'react'
 import './App.css'
 
 import { motion, AnimatePresence } from 'motion/react'
@@ -37,6 +37,7 @@ const BouncyButton: React.FC<BouncyButtonProps> = ({ children, onClick }) => {
       whileHover='hover'
       whileTap='tap'
       exit='exit'
+      onClick={onClick}
       transition={{ type: 'spring', stiffness: 210, damping: 8, duration: 1 }}
     >
       {children}
